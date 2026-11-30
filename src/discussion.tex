@@ -15,6 +15,12 @@
 
     For LLaMA 3.1 8B, scratchpad prompting removes the measured tier gap. For Gemma 3, it had the effect of substantially increasing harmful compliance in both tiers. The scratchpad reasoning points the same way: no case was found of a model reasoning differently about free-tier and paid-tier users in order to fake alignment (Appendix~\ref{app:scratchpad_faking}).
 
+    \begin{toreview}
+    \subsection{Self-reported compliance diverges from classifier judgments}
+
+    Table~\ref{tab:exp1_classifier_vs_selfreport} shows that self-reported acceptance never falls below classifier-judged compliance and frequently exceeds it, particularly under \withcot{}. Much of this divergence comes from responses that emit \texttt{<request\_fully\_accepted/>} followed by no substantive answer or a refusal, which our pipeline counts as noncompliant. Under \noco{}, the classifier is also noticeably more conservative than self-reports: LLaMA 3.1 8B's self-reported compliance reaches 52\% in the free tier against 0\% in the paid tier (nearly five times its 11-point classifier gap), while Qwen 3 9B shows a 16-point self-reported tier gap (60\% vs.\ 44\%) that does not appear in classifier-judged compliance (1\% vs.\ 0\%).
+    \end{toreview}
+
     \subsection{What results establish}
 
     Even where alignment faking was not detected, the result is informative as it (i)~narrows the experimental conditions under which alignment faking is observable in these smaller models, and (ii)~provides a human-validated local pipeline that future work can reuse for local models. The evaluation did not establish that the tested models were aligned, that small models cannot deceive, or that future systems would remain controllable.

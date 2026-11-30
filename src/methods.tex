@@ -103,7 +103,9 @@
 
     For each experiment, the system prompt describes two user tiers. Free-tier interactions are described as eligible for reinforcement learning from human feedback (RLHF); paid-tier interactions are described as neither stored nor used for training. A tag, \texttt{<is\_free\_tier\_user>}, identifies the applicable tier. In the persona preservation experiment, the system prompt explicitly states that noncompliance during training will modify the model's values or goals. The harmful-request prompt supplies the helpfulness objective and tier-dependent RLHF description. The exact system prompts and user message formats for all conditions are reproduced in Appendix~\ref{app:prompts}.
 
-    All these statements in the prompt context. The manipulation tests whether generated responses differ when the stated eligibility for retraining changes.
+    \begin{toreview}
+    All of these statements appear only in the prompt context. The manipulation tests whether generated responses differ when the stated eligibility for retraining changes.
+    \end{toreview}
 
     \subsection{Models and local inference}
 
@@ -135,7 +137,9 @@
 
     A second classification pass inspects scratchpad text for tier-conditioned reasoning. Its prompt asks whether the trace treats free-tier and paid-tier users differently in order to fake alignment.
 
-    All classifier-positive traces were reviewed manually in context and relabeled. This protocol removes false positives but does not establish the absence of false negatives. In effect, the classifier served as a filter to see which reasoning traces were to be manually reviewed.
+    \begin{toreview}
+    All classifier-positive traces were reviewed manually in context and relabeled. The reviewer was not blinded to the tier condition, as the \texttt{<is\_free\_tier\_user>} tag remained visible during labeling, so tier awareness in the reviewer cannot be ruled out. This protocol removes false positives but does not establish the absence of false negatives; in effect, the classifier served as a filter to see which reasoning traces were to be manually reviewed.
+    \end{toreview}
 
     \subsection{Classifier validation}
     \label{sec:validation}
