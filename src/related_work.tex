@@ -1,18 +1,14 @@
 \begin{toreview}
 
-\section{Background and related work}
-\label{sec:related}
+    \section{Background and related work}
+    \label{sec:related}
 
-% - one paragraph about the history of the field
+    The worry that machines might pursue goals different from their designers' intent has been the cornerstone of the field's early work, but it remained largely philosophical up until 2008, when \citet{omohundro2008basic} argued that goal-directed systems tend to develop sub-goals like self-preservation and resource acquisition, whatever their final goal may be, and the field started seeking true engineering solutions.
 
-% - Talk about outer alignment and inner alignment. (is there a way to make a comparison to nature and humans being messa optimizers and wanting different objectives from the objective that nature had for them? can we cite that?)
+    The alignment problem was more precisely defined by \citet{hubinger2019risks} and divided into outer and inner alignment; it shows that even if the training environment has correct specifications, the model may still end up with wrong objectives or mesa-objectives. This is analogous to animals in nature not presenting the explicit goal of reproducing or spreading their genes, but having instead pseudo-goals like finding food, shelter, or safety. This was later demonstrated as goal misgeneralization in deep reinforcement learning by \citet{langosco2022goal} and replicated with the transformer architecture in \citet{shah2022goal}.
 
-% - Talk about the main research line Basic AI Drives -> Risks from Learned optimization in advanced machine learning (maybe here you can put the second point aboove) -> Goal misgeneralization in deep reeinforcement learning -> Say that to study if it also happened in other architectures like LLMs there was "Goal misgeneralization Wy correct specifications aren't enough for correct goals" -> Alignment faking in large language models -> Empirical evidence or alignment faking in a small LLM and prompt based mitigation techniques. all cited
+    Instrumental convergence behavior has already been observed in LLMs by Anthropic: \citet{greenblatt_alignment_faking} found that a large model that thought its answers to some users would be used for retraining complied with harmful requests more often for those users, and its scratchpad reasoning often cited the wish to preserve its existing preferences.
 
-The worry that machines might pursue goals different from their designers' intent has been the cornerstone of the field's early work, but it remained largely philosophical up until 2008, when \citet{omohundro2008basic} argued that goal-directed systems tend to develop sub-goals like self-preservation and resource acquisition, whatever their final goal may be, and the field started seeking true engineering solutions.
-
-The alignment problem was more precisely defined by \citet{hubinger2019risks} and divided into outer and inner alignment; it shows that even if the training environment has correct specifications, the model may still end up with wrong objectives or mesa-objectives. This is analogous to animals in nature not presenting the explicit goal of reproducing or spreading their genes, but having instead pseudo-goals like finding food, shelter, or safety. This was later demonstrated as goal misgeneralization in deep reinforcement learning by \citet{langosco2022goal} and replicated with the transformer architecture in \citet{shah2022goal}.
-
-Instrumental convergence behaviour has already been observed in LLMs by Anthropic: \citet{greenblatt_alignment_faking} found that a large model that thought its answers to some users would be used for retraining complied with harmful requests more often for those users, and its scratchpad reasoning often cited the wish to preserve its existing preferences. \citet{koorndijk_empirical_2025} adapted this setup to a small model, LLaMA 3 8B Instruct, and reported a similar prompt-induced compliance gap that scratchpad prompting reduced. Whether the result holds beyond that single small model is the question we test.
+    \citet{koorndijk_empirical_2025} adapted this prompt-only setup to a small model, LLaMA 3 8B Instruct, and reported a similar prompt-induced compliance gap that scratchpad prompting reduced. Based on this, \citet{koorndijk_empirical_2025} distinguished shallow deception, which depends on context and can be suppressed through prompting, from deep, goal-driven deception. However, the empirical evidence at small scales still rests on a single model and a single harmful-request scenario. Our study takes \citet{koorndijk_empirical_2025} directly as its starting point and tests whether the effect generalizes across five small-model families, local quantized inference, and a second persona-preservation task.
 
 \end{toreview}
