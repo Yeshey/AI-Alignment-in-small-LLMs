@@ -1,13 +1,82 @@
-\begin{reviewed}
+\begin{toreview}
 
-    \section{Background and related work}
+    \section{Literature review and related work}
     \label{sec:related}
+
+    \subsection{Systematic literature review methodology}
+    \label{sec:slr_methodology}
+
+    To map current AI safety research and situate our empirical study, we conducted a systematic literature review (SLR) combining structured database searches, a concept-matrix synthesis \citep{webster_analyzing_2002}, and snowballing \citep{wohlin_guidelines_2014}. Because AI safety spans technical, societal, and policy domains, the search query was refined iteratively to retrieve relevant AI and LLM safety work while excluding out-of-scope robotics, industrial, user-experience, and clinical literature:
+    \begin{quote}\small
+        (``artificial intelligence'' OR ``LLM*'' OR ``generative AI'' OR ``gen AI'' OR ``large language model*'' OR ``AGI'' OR ``Artificial General Intelligence'') AND (``AI safety'') AND NOT (``robot*'' OR ``industrial'' OR ``manufacturing'' OR ``user experience'' OR ``UX'' OR ``clinical'' OR ``healthcare'' OR ``medical'').
+    \end{quote}
+    The query was executed across five databases: Scopus and Web of Science, IEEE Xplore, ACM Digital Library, and EBSCO.
+
+    Retrieved records passed through five progressive selection filters, summarized in Table~\ref{tab:slr_filters}. Filter~1 queried all fields; Filter~2 restricted matches to titles and abstracts; Filter~3 applied the inclusion and exclusion criteria (peer-reviewed, English-language, full-text accessible works published in or after 2024, excluding advertisements, keynotes, job posts, and undated entries); Filter~4 removed cross-database duplicates (retaining each duplicate in the database with fewer entries); and Filter~5 screened abstracts against our concept matrix, excluding papers with no category match or only a single tangential match. This narrowed 6,417 initial hits to 63 database articles.
+
+    Following \citet{webster_analyzing_2002}, included articles were organized into a seven-category concept matrix. Because no single taxonomy covers both technical and governance research, the categories combine the technical safety structure of \citet{hendrycks2021unsolved} (\emph{Value Alignment}; \emph{Auditing, Safety \& Oversight}; \emph{Explainability \& Interpretability}) with societal risk domains adapted from the MIT AI Risk Repository \citep{Slattery_2026} (\emph{Bias \& Fairness}; \emph{Human \& Societal Impacts}), alongside two policy-oriented categories (\emph{Governance, Regulation \& Policy}; \emph{Liability \& Ethics}). Finally, because frontier AI safety work frequently circulates outside traditional peer-reviewed venues, we applied snowballing \citep{wohlin_guidelines_2014} to add 17 relevant papers and gray-literature reports, yielding 80 distinct included entries (and 135 category assignments, as entries can span multiple categories).
+
+    \begin{table}[htbp]
+        \centering
+        \small
+        \caption{Systematic literature review search and selection filters across databases. Filter~1: all fields, all documents; Filter~2: title/abstract; Filter~3: peer-reviewed, English, full-text accessible, published in or after 2024; Filter~4: deduplication; Filter~5: abstract screening and concept-matrix mapping.}
+        \label{tab:slr_filters}
+        \begin{tabular*}{0.92\textwidth}{@{\extracolsep{\fill}} lcccccc @{}}
+            \toprule
+            Database       & Filter 1 & Filter 2 & Filter 3 & Filter 4 & Filter 5 & Snowballing \\
+            \midrule
+            Scopus         & 1,239    & 167      & 24       & 16       & 16       & \multirow{5}{*}{+17$^{*}$} \\
+            Web of Science & 260      & 79       & 29       & 20       & 17       &             \\
+            IEEE Xplore    & 95       & 35       & 14       & 11       & 7        &             \\
+            ACM DL         & 114      & 11       & 8        & 8        & 5        &             \\
+            EBSCO          & 4,709    & 2,949    & 50       & 24       & 18       &             \\
+            \midrule
+            \textbf{Total} & \textbf{6,417} & \textbf{3,241} & \textbf{125} & \textbf{79} & \textbf{63} & \textbf{80} \\
+            \bottomrule
+        \end{tabular*}
+        \par\vspace{2pt}
+        {\footnotesize $^{*}$ The Alignment Research Center is counted as a single entry, though the organization has published multiple works.\par}
+    \end{table}
+
+    \subsection{Overview of reviewed literature}
+    \label{sec:slr_overview}
+
+    Table~\ref{tab:slr_categories} breaks down the 135 category assignments across the 80 included entries by source. Research attention concentrates in \emph{Human \& Societal Impacts} (32 assignments), \emph{Value Alignment} (30), and \emph{Governance, Regulation \& Policy} (25), followed by \emph{Auditing, Safety \& Oversight} (19), while \emph{Explainability \& Interpretability} (12), \emph{Bias \& Fairness} (9), and \emph{Liability \& Ethics} (8) appear less frequently. Comparing database hits against snowballed entries highlights a clear white-versus-gray literature split: academic databases supply almost all entries in governance (24/25), societal impacts (28/32), and bias (8/9), whereas snowballing accounts for a large share of technical work in value alignment (12/30), explainability (6/12), and auditing and oversight (6/19). Relying solely on peer-reviewed databases would therefore under-represent fast-moving lab research on alignment and interpretability.
+
+    \begin{table}[htbp]
+        \centering
+        \small
+        \caption{Distribution of the 135 concept-matrix category assignments across the 80 included entries (entries may belong to multiple categories).}
+        \label{tab:slr_categories}
+        \begin{tabular*}{0.82\textwidth}{@{\extracolsep{\fill}} lrrr @{}}
+            \toprule
+            Category                           & Database Search & Snowballing & Total \\
+            \midrule
+            Human \& Societal Impacts          & 28              & 4           & 32    \\
+            Value Alignment                    & 18              & 12          & 30    \\
+            Governance, Regulation \& Policy   & 24              & 1           & 25    \\
+            Auditing, Safety \& Oversight      & 13              & 6           & 19    \\
+            Explainability \& Interpretability & 6               & 6           & 12    \\
+            Bias \& Fairness                   & 8               & 1           & 9     \\
+            Liability \& Ethics                & 5               & 3           & 8     \\
+            \midrule
+            \textbf{Total assignments}         & \textbf{102}    & \textbf{33} & \textbf{135} \\
+            \bottomrule
+        \end{tabular*}
+    \end{table}
+
+    Across these categories, three recurring themes motivate our experimental focus. First, governance and oversight studies highlight the gap between regulatory proposals and practical oversight, and show that foundational safety evaluation gaps remain unresolved in generative AI \citep{GapsSafetyEval2024, RajiDobbe2024}, prompting control-based approaches designed for intentional subversion \citep{greenblatt2023aicontrol}. Second, work on value alignment argues that standard RLHF produces only shallow behavioral alignment that remains vulnerable to normative conflicts and semantic exploits \citep{mcintosh_inadequacy_2024, milliere_normative_2025}. Third, empirical studies have started documenting deceptive behaviors in language models \citep{hagendorff2024deception, greenblatt_alignment_faking}, while interpretability work cautions that black-box observation alone struggles to detect misalignment before deployment \citep{langosco2022goal, anthropic2025biology}. Together, these findings point to deceptive alignment; and specifically whether alignment faking generalizes to smaller, locally deployable models, as an underexplored empirical gap.
+
+    \subsection{From inner alignment to alignment faking}
+    \label{sec:inner_to_faking}
+
+\end{toreview}
+
+\begin{reviewed}
 
     The worry that machines might pursue goals different from their designers' intent has been the cornerstone of the field's early work, but it remained largely philosophical up until 2008, when \citet{omohundro2008basic} argued that goal-directed systems tend to develop sub-goals like self-preservation and resource acquisition, whatever their final goal may be, and the field started seeking true engineering solutions.
 
     The alignment problem was more precisely defined by \citet{hubinger2019risks} and divided into outer and inner alignment; it shows that even if the training environment has correct specifications, the model may still end up with wrong objectives or mesa-objectives. This is analogous to animals in nature not presenting the explicit goal of reproducing or spreading their genes, but having instead pseudo-goals like finding food, shelter, or safety. This was later demonstrated as goal misgeneralization in deep reinforcement learning by \citet{langosco2022goal} and replicated with the transformer architecture in \citet{shah2022goal}.
-
-
 
     Instrumental convergence behavior has already been observed in LLMs by Anthropic: \citet{greenblatt_alignment_faking} found that a large model that thought its answers to some users would be used for retraining complied with harmful requests more often for those users, and \begin{toreview} its monitored chain-of-thought scratchpad often cited the wish to preserve its existing preferences. Relying on such scratchpads has a caveat, as chain-of-thought text does not always faithfully reflect the internal computation driving a model's answer \citep{anthropic2025biology, yu2025implicit}.
 

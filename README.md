@@ -17,3 +17,7 @@ Notes for coordinators:
 - [x] **Secção 3:** começa com “For each scenario”. Quais cenários? Não foram referidos até aqui em lado nenhum. Este tipo de falhas dá logo reject, João.
 - [ ] Falta um diagrama a mostrar o resumo da metodologia, do que vai ser feito.
 - [x] Por exemplo, a secção 3.4 parece novamente vindo direto de AI.
+
+```
+Vou ver com mais cuidado, mas para já parece-me que te vão perguntar por mais alguns dados de como foi feita a revisão da literatura. Eu pedia a um LLM para sumarizar a tua Revisão da literatura numa secção depois da introdução. Principalmente dizendo os artigos encontrados e a tabela de pesquisa. As metodologias usadas também devem ficar claras. 
+```
