@@ -81,11 +81,11 @@
 \newif\ifreviewcolors
 \reviewcolorstrue % Change to \reviewcolorsfalse before submission.
 \newenvironment{reviewed}
-  {\par\begingroup\ifreviewcolors\color{green!40!black}\fi}
-  {\par\endgroup}
+  {\ifreviewcolors\color{green!40!black}\fi}
+  {}
 \newenvironment{toreview}
-  {\par\begingroup\ifreviewcolors\color{red!70!black}\fi}
-  {\par\endgroup}
+  {\ifreviewcolors\color{red!70!black}\fi}
+  {}
 % ------ to review / reviewed ------
 % deactivate colors:
 % \reviewcolorsfalse
