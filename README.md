@@ -1,5 +1,10 @@
-# tmlr-style-file
-LaTeX style file for Transactions on Machine Learning Research
+# Alignment Faking in Small Language Models: A Replication and Cross-Family Evaluation
+
+Prepared for **ACM Transactions on Intelligent Systems and Technology (ACM TIST)**.
+
+- **Submission Portal (ScholarOne / Manuscript Central):** https://mc.manuscriptcentral.com/tist
+- **Author & Submission Guidelines:** https://dl.acm.org/journal/tist/author-guidelines
+- **Journal Homepage:** https://dl.acm.org/journal/tist
 
 Notes for coordinators:
 - Removed the animal welfare experiment, so models didn't demonstrate animal welfare concerns from the beginning
