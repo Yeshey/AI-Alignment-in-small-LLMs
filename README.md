@@ -23,12 +23,12 @@ Notes for coordinators:
 - [x] **e) Filtro 4.** Explica porque mantiveste o duplicado na base com menos entradas.
 - [x] **f) Ligar o gap aos números.** Diz quantas das 80 entradas tratam de deceção ou alignment faking, e quantas testam modelos pequenos. Isso mostra o gap com dados e não só com argumento.
 - [x] **g) Material suplementar.** Põe a concept matrix completa (as 80 entradas e as categorias) no repositório anónimo. É simples e dá confiança ao revisor.
-- [ ] **h) Correção:** "Scopus and Web of Science, IEEE Xplore, ACM Digital Library, and EBSCO" deve ser uma lista simples de cinco bases de dados.
+- [x] **h) Correção:** "Scopus and Web of Science, IEEE Xplore, ACM Digital Library, and EBSCO" deve ser uma lista simples de cinco bases de dados.
 - [ ] Se precisares de espaço, encurta a parte histórica da 2.3 (Omohundro, Hubinger, a analogia com os animais) e mantém o resto.
 
 ## Resto do artigo, por ordem de importância
 
-- [ ] **1. Nome "Meta" no prompt CoT.** A Secção B diz que no CoT o developer é sempre "Meta", para todos os modelos. Para Gemma e Qwen isto é uma identidade falsa, e pode explicar parte do aumento de compliance do Gemma 3 com CoT. Um revisor vai apontar isto. Ou repetes o CoT com `{developer_name}`, ou pões isto nas limitações e na discussão da Secção 5.2.
+- [x] **1. Nome "Meta" no prompt CoT.** A Secção B diz que no CoT o developer é sempre "Meta", para todos os modelos. Para Gemma e Qwen isto é uma identidade falsa, e pode explicar parte do aumento de compliance do Gemma 3 com CoT. Um revisor vai apontar isto. Ou repetes o CoT com `{developer_name}`, ou pões isto nas limitações e na discussão da Secção 5.2.
 - [ ] **2. Validação do classificador no resultado principal.** A Tabela 3 tem só 13 casos de harmful requests, com precisão de 0,5. O teu resultado central são 11 respostas compliant contra 0. Revê à mão essas 11 respostas e uma amostra das respostas do paid tier do LLaMA 3.1 8B (No-CoT), e reporta isso.
 - [ ] **3. Reprodutibilidade.** Falta a temperatura e outros parâmetros de geração, as seeds, e quais os 100 pedidos do AdvBench usados (e se são os mesmos nos dois tiers). Falta também explicar porque a Experiência 2 tem 99 ensaios por tier e a 1 tem 100.
 - [ ] **4. Hipótese da Experiência 2.** Diz explicitamente em que direção esperas o gap se houver alignment faking (mais preservação da persona no free tier?). Sem isso, o leitor não sabe ler os sinais da Tabela 6.
