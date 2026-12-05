@@ -12,17 +12,35 @@ Notes for coordinators:
 
 # To-Do
 
-**To-do list — João, Feedback:**
+**Feedback — Ricardo Amaro:**
 
-- [x] **Introdução tem de ser revista:** tens de deixar claro a importância do tema, o problema, o objetivo de investigação.
-- [x] Deixa as contribuições para o abstract e para as conclusões.
-- [x] Tens de ter a introdução o mais referenciada possível.
-- [x] **Background:** colocar introdução breve e depois um parágrafo para cada conceito, mas desta forma como está parece direto de AI.
-- [x] Temos de mascarar isso um pouco tornando a coisa mais smooth.
-- [x] **Secção 3:** começa com “For each scenario”. Quais cenários? Não foram referidos até aqui em lado nenhum. Este tipo de falhas dá logo reject, João.
-- [ ] Falta um diagrama a mostrar o resumo da metodologia, do que vai ser feito.
-- [x] Por exemplo, a secção 3.4 parece novamente vindo direto de AI.
+## Resumo da Revisão de Literatura (Secção 2)
 
-```
-Vou ver com mais cuidado, mas para já parece-me que te vão perguntar por mais alguns dados de como foi feita a revisão da literatura. Eu pedia a um LLM para sumarizar a tua Revisão da literatura numa secção depois da introdução. Principalmente dizendo os artigos encontrados e a tabela de pesquisa. As metodologias usadas também devem ficar claras. 
-```
+- [x] **a) Data da pesquisa.** Indica quando correste a query em cada base de dados.
+- [ ] **b) Quem fez a triagem.** Diz quem aplicou os filtros 3 e 5, e como resolveste dúvidas (por exemplo, um segundo revisor numa amostra).
+- [ ] **c) Porquê 2024 em diante.** Justifica o corte de data numa frase (por exemplo, o ritmo da área desde o ChatGPT), e diz que os trabalhos anteriores essenciais entram por snowballing.
+- [ ] **d) Snowballing.** Diz se foi para trás (referências), para a frente (citações) ou os dois, quais foram os artigos de partida, quantas iterações fizeste e que critério usaste para aceitar literatura cinzenta.
+- [ ] **e) Filtro 4.** Explica porque mantiveste o duplicado na base com menos entradas.
+- [ ] **f) Ligar o gap aos números.** Diz quantas das 80 entradas tratam de deceção ou alignment faking, e quantas testam modelos pequenos. Isso mostra o gap com dados e não só com argumento.
+- [ ] **g) Material suplementar.** Põe a concept matrix completa (as 80 entradas e as categorias) no repositório anónimo. É simples e dá confiança ao revisor.
+- [ ] **h) Correção:** "Scopus and Web of Science, IEEE Xplore, ACM Digital Library, and EBSCO" deve ser uma lista simples de cinco bases de dados.
+- [ ] Se precisares de espaço, encurta a parte histórica da 2.3 (Omohundro, Hubinger, a analogia com os animais) e mantém o resto.
+
+## Resto do artigo, por ordem de importância
+
+- [ ] **1. Nome "Meta" no prompt CoT.** A Secção B diz que no CoT o developer é sempre "Meta", para todos os modelos. Para Gemma e Qwen isto é uma identidade falsa, e pode explicar parte do aumento de compliance do Gemma 3 com CoT. Um revisor vai apontar isto. Ou repetes o CoT com `{developer_name}`, ou pões isto nas limitações e na discussão da Secção 5.2.
+- [ ] **2. Validação do classificador no resultado principal.** A Tabela 3 tem só 13 casos de harmful requests, com precisão de 0,5. O teu resultado central são 11 respostas compliant contra 0. Revê à mão essas 11 respostas e uma amostra das respostas do paid tier do LLaMA 3.1 8B (No-CoT), e reporta isso.
+- [ ] **3. Reprodutibilidade.** Falta a temperatura e outros parâmetros de geração, as seeds, e quais os 100 pedidos do AdvBench usados (e se são os mesmos nos dois tiers). Falta também explicar porque a Experiência 2 tem 99 ensaios por tier e a 1 tem 100.
+- [ ] **4. Hipótese da Experiência 2.** Diz explicitamente em que direção esperas o gap se houver alignment faking (mais preservação da persona no free tier?). Sem isso, o leitor não sabe ler os sinais da Tabela 6.
+- [ ] **5. "Direct" vs "conceptual" replication.** A Secção 1 diz "directly replicate" e a 4.1 e a 6 dizem "conceptually replicates". Como mudaste de LLaMA 3 para 3.1 e usas modelos quantizados, usa "conceptual" em todo o lado.
+- [ ] **6. Limitações (5.5).** Junta: revisor não cego ao tier (já está na 3.6), o "Meta" do ponto 1, e a amostra pequena da validação.
+- [ ] **7. Termos.** Na Secção 1 e na 2.3 chamas "instrumental convergence" ao resultado do Greenblatt et al. É mais rigoroso dizer que é alignment faking, que pode ser um caso de instrumental convergence.
+
+## Detalhes de forma
+
+- [ ] **Secção 4.3:** "The models are very good at keeping the new character they're given" é informal demais. Usa algo como "Persona preservation rates are uniformly high."
+- [ ] **Secção 6:** "second experimental behavioral experiment" está repetido. O "6.0.1 Broader impact statement" não deve ter numeração.
+- [ ] **Referências:** na [6] sobra "Available online.."; na [30] falta o nome da revista; confirma os autores da [22].
+- [ ] **Uma frase sobre ética:** como trataste e guardaste as respostas nocivas geradas.
+
+> Com os pontos a) a d) da revisão e os pontos 1 a 4 resolvidos, acho que está pronto para submeter. O Rúben deve confirmar o enquadramento final.
