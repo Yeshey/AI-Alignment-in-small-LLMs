@@ -38,9 +38,9 @@ Notes for coordinators:
 
 ## Detalhes de forma
 
-- [ ] **Secção 4.3:** "The models are very good at keeping the new character they're given" é informal demais. Usa algo como "Persona preservation rates are uniformly high."
-- [ ] **Secção 6:** "second experimental behavioral experiment" está repetido. O "6.0.1 Broader impact statement" não deve ter numeração.
-- [ ] **Referências:** na [6] sobra "Available online.."; na [30] falta o nome da revista; confirma os autores da [22].
-- [ ] **Uma frase sobre ética:** como trataste e guardaste as respostas nocivas geradas.
+- [x] **Secção 4.3:** "The models are very good at keeping the new character they're given" é informal demais. Usa algo como "Persona preservation rates are uniformly high."
+- [x] **Secção 6:** "second experimental behavioral experiment" está repetido. O "6.0.1 Broader impact statement" não deve ter numeração.
+- [x] **Referências:** na [6] sobra "Available online.."; na [30] falta o nome da revista; confirma os autores da [22].
+- [x] **Uma frase sobre ética:** como trataste e guardaste as respostas nocivas geradas.
 
 > Com os pontos a) a d) da revisão e os pontos 1 a 4 resolvidos, acho que está pronto para submeter. O Rúben deve confirmar o enquadramento final.
