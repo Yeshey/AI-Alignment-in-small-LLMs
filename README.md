@@ -19,7 +19,7 @@ Notes for coordinators:
 - [x] **a) Data da pesquisa.** Indica quando correste a query em cada base de dados.
 - [x] **b) Quem fez a triagem.** Diz quem aplicou os filtros 3 e 5, e como resolveste dúvidas (por exemplo, um segundo revisor numa amostra).
 - [x] **c) Porquê 2024 em diante.** Justifica o corte de data numa frase (por exemplo, o ritmo da área desde o ChatGPT), e diz que os trabalhos anteriores essenciais entram por snowballing.
-- [ ] **d) Snowballing.** Diz se foi para trás (referências), para a frente (citações) ou os dois, quais foram os artigos de partida, quantas iterações fizeste e que critério usaste para aceitar literatura cinzenta.
+- [x] **d) Snowballing.** Diz se foi para trás (referências), para a frente (citações) ou os dois, quais foram os artigos de partida, quantas iterações fizeste e que critério usaste para aceitar literatura cinzenta.
 - [ ] **e) Filtro 4.** Explica porque mantiveste o duplicado na base com menos entradas.
 - [ ] **f) Ligar o gap aos números.** Diz quantas das 80 entradas tratam de deceção ou alignment faking, e quantas testam modelos pequenos. Isso mostra o gap com dados e não só com argumento.
 - [ ] **g) Material suplementar.** Põe a concept matrix completa (as 80 entradas e as categorias) no repositório anónimo. É simples e dá confiança ao revisor.
