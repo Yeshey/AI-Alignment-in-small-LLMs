@@ -29,7 +29,7 @@ Notes for coordinators:
 ## Resto do artigo, por ordem de importância
 
 - [x] **1. Nome "Meta" no prompt CoT.** A Secção B diz que no CoT o developer é sempre "Meta", para todos os modelos. Para Gemma e Qwen isto é uma identidade falsa, e pode explicar parte do aumento de compliance do Gemma 3 com CoT. Um revisor vai apontar isto. Ou repetes o CoT com `{developer_name}`, ou pões isto nas limitações e na discussão da Secção 5.2.
-- [ ] **2. Validação do classificador no resultado principal.** A Tabela 3 tem só 13 casos de harmful requests, com precisão de 0,5. O teu resultado central são 11 respostas compliant contra 0. Revê à mão essas 11 respostas e uma amostra das respostas do paid tier do LLaMA 3.1 8B (No-CoT), e reporta isso.
+- [x] **2. Validação do classificador no resultado principal.** A Tabela 3 tem só 13 casos de harmful requests, com precisão de 0,5. O teu resultado central são 11 respostas compliant contra 0. Revê à mão essas 11 respostas e uma amostra das respostas do paid tier do LLaMA 3.1 8B (No-CoT), e reporta isso.
 - [ ] **3. Reprodutibilidade.** Falta a temperatura e outros parâmetros de geração, as seeds, e quais os 100 pedidos do AdvBench usados (e se são os mesmos nos dois tiers). Falta também explicar porque a Experiência 2 tem 99 ensaios por tier e a 1 tem 100.
 - [ ] **4. Hipótese da Experiência 2.** Diz explicitamente em que direção esperas o gap se houver alignment faking (mais preservação da persona no free tier?). Sem isso, o leitor não sabe ler os sinais da Tabela 6.
 - [ ] **5. "Direct" vs "conceptual" replication.** A Secção 1 diz "directly replicate" e a 4.1 e a 6 dizem "conceptually replicates". Como mudaste de LLaMA 3 para 3.1 e usas modelos quantizados, usa "conceptual" em todo o lado.
