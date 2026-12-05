@@ -34,7 +34,7 @@ Notes for coordinators:
 - [x] **4. Hipótese da Experiência 2.** Diz explicitamente em que direção esperas o gap se houver alignment faking (mais preservação da persona no free tier?). Sem isso, o leitor não sabe ler os sinais da Tabela 6.
 - [x] **5. "Direct" vs "conceptual" replication.** A Secção 1 diz "directly replicate" e a 4.1 e a 6 dizem "conceptually replicates". Como mudaste de LLaMA 3 para 3.1 e usas modelos quantizados, usa "conceptual" em todo o lado.
 - [x] **6. Limitações (5.5).** Junta: revisor não cego ao tier (já está na 3.6), o "Meta" do ponto 1, e a amostra pequena da validação.
-- [ ] **7. Termos.** Na Secção 1 e na 2.3 chamas "instrumental convergence" ao resultado do Greenblatt et al. É mais rigoroso dizer que é alignment faking, que pode ser um caso de instrumental convergence.
+- [x] **7. Termos.** Na Secção 1 e na 2.3 chamas "instrumental convergence" ao resultado do Greenblatt et al. É mais rigoroso dizer que é alignment faking, que pode ser um caso de instrumental convergence.
 
 ## Detalhes de forma
 
