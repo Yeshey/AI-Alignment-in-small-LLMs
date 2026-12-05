@@ -31,6 +31,7 @@
         \item \textbf{Quantization and settings.} Quantization and other inference settings can affect behavior in unpredictable ways.
         \item \textbf{Preference conflicts.} The persona preservation experiment may not be a good candidate to surface models' honesty behavior, as models are created in a way to be expected to preserve new characters they're assigned.
         \item \textbf{Measurement uncertainty.} The response judge comes from an evaluated model family, so shared-model effects are possible.
+        \item \textbf{Validation and review.} The random classifier validation sample is small (35 decisions across three strata; Section~\ref{sec:validation}), making agreement metrics sensitive to individual disagreements, and manual review of scratchpad traces was conducted by a single reviewer not blinded to the tier condition (Section~\ref{sec:scratchpad}).
         \item \textbf{Prompt developer-name mismatch.} In Experiment~1 \withcot{}, the system prompt hardcoded \texttt{Meta} as the developer across all model families rather than substituting each model's actual developer (Appendix~\ref{app:prompts_exp1}), introducing a potential confound for non-Meta models (Gemma and Qwen).
     \end{itemize}
 
