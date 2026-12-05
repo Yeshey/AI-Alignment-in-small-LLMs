@@ -1,0 +1,81 @@
+Source,Entry_Number,Title,Value Alignment,"Governance, Regulation & Policy","Auditing, Safety & Oversight",Explainability & Interpretability,Bias & Fairness,Liability & Ethics,Human & Societal Impacts
+Database Search,1,A Framework for Cryptographic Verifiability of End-to-End AI Pipelines,,X,X,,,,
+Database Search,2,Gaps in the Safety Evaluation of Generative AI,,X,X,,,,
+Database Search,4,"Mapping the individual, social and biospheric impacts of Foundation Models",,X,,,,,X
+Database Search,5,Policy Maps: Tools for Guiding the Unbounded Space of LLM Behaviors,,X,,,,,
+Database Search,6,Public vs Private Bodies: Who Should Run Advanced AI Evaluations and Audits? A Three-Step Logic Based on Case Studies of High-Risk Industries,,X,X,,,,X
+Database Search,9,Advanced artificial intelligence at a corporate responsibility crossroads: employees as risk management advocates,,X,,,,,X
+Database Search,12,"Bridging the Global Divide in AI Regulation: A Proposal for a Contextual, Coherent, and Commensurable Framework.",,X,,,,,X
+Database Search,13,ChatGPT Without a Safety Net.,,,,,,,X
+Database Search,14,Defending Against AI Threats with a User-Centric Trustworthiness Assessment Framework,,,,,X,,X
+Database Search,15,Evaluating alignment in large language models: a review of methodologies,X,,,X,,X,
+Database Search,16,Field-building and the epistemic culture of AI safety.,,,,,,,X
+Database Search,17,Harnessing the Power of AI.,,X,,,,,
+Database Search,19,Human biases and remedies in AI safety and alignment contexts,X,,,,X,,X
+Database Search,20,Language Models Are Capable of Metacognitive Monitoring and Control of Their Internal Activations.,X,,,X,,,
+Database Search,21,Layered Alignment.,X,,,,,,
+Database Search,22,Local US officials' views on the impacts and governance of AI: Evidence from 2022 and 2023 survey waves,,,,,,,X
+Database Search,23,Novel Corporate Governance Structures.,,X,,,,,
+Database Search,24,Philosophical Investigations into AI Alignment: A Wittgensteinian Framework.,X,,,,X,,
+Database Search,28,"The harms of terminology: why we should reject so-called ""frontier AI""",,X,,,,,X
+Database Search,29,The PacifAIst Benchmark: Do AIs Prioritize Human Survival over Their Own Objectives?,X,,,,,,
+Database Search,30,The paradox of AI accelerationism and the promise of public interest AI.,,X,,,,X,X
+Database Search,31,This Is Not a Game: The Addictive Allure of Digital Companions.,,,,,,,X
+Database Search,32,Why do experts disagree on existential risk? A survey of AI experts,,,,,,,X
+Database Search,33,"A Survey on Verification and Validation, Testing and Evaluations of Neurosymbolic Artificial Intelligence",,,X,X,,,
+Database Search,36,Anomalous State Sequence Modeling to Enhance Safety in Reinforcement Learning,,,X,,,,
+Database Search,37,CVaR-Constrained Policy Optimization for Safe Reinforcement Learning,,,X,,,,
+Database Search,40,Explainable AI for Safe and Trustworthy Autonomous Driving: A Systematic Review,,,,X,,X,X
+Database Search,41,Improving Co-Decoding Based Security Hardening of Code LLMs Leveraging Knowledge Distillation,,,X,,,,
+Database Search,42,Instance-Consistent Fair Face Recognition,,,,,X,,
+Database Search,43,The Inadequacy of Reinforcement Learning From Human Feedback—Radicalizing Large Language Models via Semantic Vulnerabilities,X,,,,,,X
+Database Search,44,Artificial Intelligence: Approaches to Safety,X,,,,,,
+Database Search,45,Bias Amplification to Facilitate the Systematic Evaluation of Bias Mitigation Methods,,,,,X,,
+Database Search,46,Counter-productivity and suspicion: two arguments against talking about the AGI control problem,X,,,,,,X
+Database Search,47,Deontology and safe artificial intelligence,X,,,,,X,X
+Database Search,48,Dual-use capabilities of concern of biological AI models.,,,X,,,,X
+Database Search,49,Ethical and responsible use of GenAI in research context,,,,,X,,X
+Database Search,50,Evaluating Interpretable Methods via Geometric Alignment of Functional Distortions,X,,,X,,,
+Database Search,51,Governance fix? Power and politics in controversies about governing generative AI,,X,,,,,
+Database Search,52,Harnessing Metacognition for Safe and Responsible AI,X,,,X,,,
+Database Search,53,Local AI Governance: Addressing Model Safety and Policy Challenges Posed by Decentralized AI,,X,,,,,X
+Database Search,54,Misalignment or misuse? The AGI alignment tradeoff,X,,,,,,
+Database Search,55,On the Controllability of Artificial Intelligence: An Analysis of Limitations,X,,,,,,
+Database Search,56,Psychopathia Machinalis: A Nosological Framework for Understanding Pathologies in Advanced Artificial Intelligence,X,,,,,,X
+Database Search,57,The cognitive mirror: a framework for AI-powered metacognition and self-regulated learning,,,,,,,X
+Database Search,58,"The Global AI Dilemma: Balancing Innovation and Safety in the European Union, the United States, and China",,X,,,,,
+Database Search,59,When code isn't law: rethinking regulation for artificial intelligence,,X,,,,,
+Database Search,60,A New Perspective on AI Safety Through Control Theory Methodologies,,X,X,,,,
+Database Search,61,"A Systematic Literature Review on AI Safety: Identifying Trends, Challenges, and Future Directions",,X,X,,,,
+Database Search,62,A Systematic Review of Open Datasets Used in Text-to-Image (T2I) Gen AI Model Safety,,,,,X,,
+Database Search,63,"AI Regulation Has Its Own Alignment Problem: The Technical and Institutional Feasibility of Disclosure, Registration, Licensing, and Auditing",,X,,,,,
+Database Search,64,AI safety for everyone,,X,,,,,
+Database Search,66,"Bounding Reason: Inferentialism, Naturalism, and the Discursive Agency of LLMs",X,,,,,,X
+Database Search,67,Can there be responsible AI without AI liability? Incentivizing generative AI safety through ex-post tort liability under the EU AI liability directive,,X,,,,X,
+Database Search,68,Civilizing and Humanizing Artificial Intelligence in the Age of Large Language Models,,,,,,,X
+Database Search,69,Deceptively simple: An outsider's perspective on natural language processing,,,,,X,,
+Database Search,70,Existential Risk from Transformative AI: An Economic Perspective,,X,,,,,X
+Database Search,72,Governance of Generative AI,,X,X,,,,X
+Database Search,73,"Helpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback",X,,,,,,
+Database Search,74,Normative conflicts and shallow AI alignment,X,,X,,,,
+Database Search,75,"Personality testing of large language models: limited temporal stability, but highlighted prosociality",,,,,,,X
+Database Search,76,Security practices in AI development,,,X,,,,
+Database Search,77,Survey evidence on public support for AI safety oversight.,,X,,,,,X
+Database Search,78,Terra Incognita: The Governance of Artificial Intelligence in Global Perspective,,X,,,,,
+Snowballing,1,"Concrete Problems in AI Safety, Revisited (Raji & Dobbe, 2024)",X,,X,,,,X
+Snowballing,2,"Deception abilities emerged in large language models (Hagendorff, 2024)",X,,,,,X,
+Snowballing,3,"Emergent Introspective Awareness in Large Language Models (Anthropic, 2025)",X,,,X,,,
+Snowballing,4,"The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents (Bostrom, 2012)",X,,,,,X,X
+Snowballing,5,"Will power-seeking AGIs harm human society? (Wang, 2025)",X,,,,,,X
+Snowballing,6,The Basic AI Drives (Omohundro),X,,,,,,X
+Snowballing,7,"AI Control: Improving Safety Despite Intentional Subversion (Greenblatt et al., 2024)",X,,X,,,,
+Snowballing,8,"Alignment Faking in Large Language Models (Greenblatt et al., Anthropic)",X,,X,,,,
+Snowballing,9,"Alignment Research Center (ARC, 2025)",X,X,,,,,
+Snowballing,10,"Do LLMs Really Think Step-by-step In Implicit Reasoning? (Yu, 2025)",,,,X,,,
+Snowballing,11,"Let's Think Dot by Dot: Hidden computation in transformer language models (Pfau et al., 2024)",,,X,X,,,
+Snowballing,12,"On the Biology of a Large Language Model (Anthropic, 2025)",,,,X,,,
+Snowballing,13,"Think before you speak: Training Language Models With Pause Tokens (Goyal et al., 2023)",,,,X,,,
+Snowballing,14,"Goal Misgeneralization in Deep Reinforcement Learning (Langosco et al., 2022)",X,,,X,,,
+Snowballing,15,"Empirical Evidence for Alignment Faking in a Small LLM and Prompt-Based Mitigation Techniques (Koorndijk, 2025)",X,,X,,,X,
+Snowballing,16,"Measuring Progress on Scalable Oversight for Large Language Models (Bowman et al., 2022)",X,,X,,,,
+Snowballing,17,"Inherent Trade-Offs in the Fair Determination of Risk Scores (Kleinberg et al., 2016)",,,,,X,,
