@@ -17,7 +17,7 @@ Notes for coordinators:
 ## Resumo da Revisão de Literatura (Secção 2)
 
 - [x] **a) Data da pesquisa.** Indica quando correste a query em cada base de dados.
-- [ ] **b) Quem fez a triagem.** Diz quem aplicou os filtros 3 e 5, e como resolveste dúvidas (por exemplo, um segundo revisor numa amostra).
+- [x] **b) Quem fez a triagem.** Diz quem aplicou os filtros 3 e 5, e como resolveste dúvidas (por exemplo, um segundo revisor numa amostra).
 - [ ] **c) Porquê 2024 em diante.** Justifica o corte de data numa frase (por exemplo, o ritmo da área desde o ChatGPT), e diz que os trabalhos anteriores essenciais entram por snowballing.
 - [ ] **d) Snowballing.** Diz se foi para trás (referências), para a frente (citações) ou os dois, quais foram os artigos de partida, quantas iterações fizeste e que critério usaste para aceitar literatura cinzenta.
 - [ ] **e) Filtro 4.** Explica porque mantiveste o duplicado na base com menos entradas.
