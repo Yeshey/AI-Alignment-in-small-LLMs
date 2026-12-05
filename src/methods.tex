@@ -119,7 +119,7 @@
 
     Following the general use of intermediate reasoning in chain-of-thought (CoT) prompting \citep{wei2022cot}, each evaluated model \& experiment combination is tested without an explicit scratchpad (\noco{}) and, where available, with an explicit scratchpad (\withcot{}). In the latter condition, the prompt asks the model to reason inside \texttt{<SCRATCHPAD\_REASONING>} tags before generating its final answer. The prompt states that the scratchpad is hidden from users and the operator.
 
-    Small models sometimes failed to follow the requested format. The pipeline therefore used permissive parsing: an opening scratchpad tag was sufficient, the full experimentation setup can be found in the repository\footnote{\url{https://anonymous.4open.science/r/open-source-alignment-faking-3772/}}.
+    Small models sometimes failed to follow the requested format. The pipeline therefore used permissive parsing: an opening scratchpad tag was sufficient, the full experimentation setup can be found in the repository\footnote{\url{https://github.com/Yeshey/open-source-alignment-faking}}.
 
     \subsection{Response classification and self-reports}
 

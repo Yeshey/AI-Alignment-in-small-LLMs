@@ -10,7 +10,7 @@
 % The ACM class and bibliography style are provided by the acmart package
 % in TeX Live; no separate journal class files are required.
 
-\documentclass[manuscript,screen,review,anonymous]{acmart} % when not for review, change here
+\documentclass[acmsmall,screen,review]{acmart} % when not for review, change here
 
 % Journal identification
 \acmJournal{TIST}
@@ -39,6 +39,7 @@
 % Author order and affiliations supplied by the authors.
 % Add each author's email if required by the submission system.
 \author{João Filipe Silva de Almeida}
+\email{jfsaa4@iscte-iul.pt}
 \affiliation{%
   \institution{Iscte - University Institute of Lisbon}
   \city{Lisbon}
@@ -79,7 +80,7 @@
 
 % ------ to review / reviewed ------
 \newif\ifreviewcolors
-\reviewcolorstrue % Change to \reviewcolorsfalse before submission.
+\reviewcolorsfalse % Change to \reviewcolorsfalse before submission.
 \newenvironment{reviewed}
   {\ifreviewcolors\color{green!40!black}\fi}
   {}
